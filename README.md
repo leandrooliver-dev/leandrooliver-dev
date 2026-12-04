@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/anime-cyberpunk-banner.jpg" width="100%" alt="Leandro Oliveira — Fullstack Developer. Ilustração anime de um desenvolvedor em seu quarto com vista para uma cidade cyberpunk." />
+<img src="./assets/electric-gaze-banner.gif" width="100%" alt="Leandro Oliveira — Fullstack Developer. Retrato em dither animado ao lado de um editor de código com stack, produtos e próximos projetos." />
 
 <br />
 
