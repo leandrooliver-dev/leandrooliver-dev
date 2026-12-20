@@ -1,0 +1,127 @@
+{
+  "name": "Leandro",
+  "fullName": "Leandro Oliveira de Sousa",
+  "username": "leandrooliver-dev",
+  "role": "Fullstack Developer",
+  "location": "Boa Vista, RR · Brasil",
+  "about": [
+    [
+      "HEAD → main",
+      "Construindo produtos com Flutter, NestJS e IA"
+    ],
+    [
+      "feat",
+      "Desenvolvendo VitaAI e Apex"
+    ],
+    [
+      "integrations",
+      "Automatizando fluxos no Sábio.dev"
+    ],
+    [
+      "next",
+      "Planejando Animesse"
+    ]
+  ],
+  "stack": [
+    [
+      "Flutter",
+      "FL"
+    ],
+    [
+      "Dart",
+      "DA"
+    ],
+    [
+      "React",
+      "RE"
+    ],
+    [
+      "Next.js",
+      "N"
+    ],
+    [
+      "TypeScript",
+      "TS"
+    ],
+    [
+      "NestJS",
+      "NE"
+    ],
+    [
+      "MongoDB",
+      "M"
+    ],
+    [
+      "Redis",
+      "R"
+    ],
+    [
+      "Firebase",
+      "FI"
+    ],
+    [
+      "Docker",
+      "DO"
+    ],
+    [
+      "Cloud Run",
+      "CR"
+    ],
+    [
+      "GitHub Actions",
+      "GH"
+    ],
+    [
+      "WebSockets",
+      "WS"
+    ],
+    [
+      "OpenAI",
+      "AI"
+    ],
+    [
+      "Claude",
+      "CL"
+    ],
+    [
+      "Slack",
+      "SL"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "VitaAI",
+      "desc": [
+        "Currículos e carreira com IA.",
+        "Editor, ATS e entrevistas."
+      ],
+      "tags": "IA · Flutter · Firebase"
+    },
+    {
+      "name": "Apex",
+      "desc": [
+        "Gestão e gamificação para",
+        "times de desenvolvimento."
+      ],
+      "tags": "NestJS · Flutter · MongoDB"
+    },
+    {
+      "name": "Sábio.dev",
+      "desc": [
+        "Gestão de projetos, automações",
+        "e agentes integrados ao Slack."
+      ],
+      "tags": "NestJS · Redis · WebSockets",
+      "url": "https://github.com/Sabe-o-dev"
+    },
+    {
+      "name": "Oraculo API",
+      "desc": [
+        "Repositório pessoal de API",
+        "em TypeScript."
+      ],
+      "tags": "TypeScript · API",
+      "url": "https://github.com/leandrooliver-dev/oraculo_api"
+    }
+  ]
+}
